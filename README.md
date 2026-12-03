@@ -50,4 +50,4 @@ If you have any questions regarding this Privacy Policy or how data is handled b
 
 Maintainer: Debasish (IT Support & Security, GreenJeeva)
 
-Contact Email: itsupport@greenjeeva.com
+Contact Email: debasish.l@dbi360.com
